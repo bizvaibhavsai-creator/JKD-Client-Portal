@@ -1,8 +1,6 @@
 import { Header } from "@/components/layout/header";
 import { StudentDetail } from "@/components/admin/student-detail";
 
-export const runtime = "edge";
-
 export default async function StudentDetailPage({
   params,
 }: {
