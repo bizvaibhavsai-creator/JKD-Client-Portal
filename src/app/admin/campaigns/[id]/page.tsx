@@ -1,4 +1,7 @@
 import { Header } from "@/components/layout/header";
+
+export const runtime = "edge";
+
 import {
   Card,
   CardContent,

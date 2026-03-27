@@ -1,6 +1,8 @@
 import { Header } from "@/components/layout/header";
 import { AuditReview } from "@/components/admin/audit-review";
 
+export const runtime = "edge";
+
 export default async function AuditDetailPage({
   params,
 }: {
